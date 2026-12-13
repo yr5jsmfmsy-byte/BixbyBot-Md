@@ -3,13 +3,13 @@ import chalk from 'chalk'
 import fs from 'fs'
 import { fileURLToPath } from 'url'
 
-global.botnumber = "393510880772"
+global.botnumber = "14385539380"
 global.confirmCode = ""
 
 global.owner = [
-  ['393511967250', '‎⁨Fₐₜₐₗᵢₛₘ ₑgₒ⁩', true],
-  ['14385539380', '‎⁨Fₐₜₐₗᵢₛₘ ₑgₒ⁩', true],
-  ['xxxxxxxxxx'],	
+  ['393511967250', '‎⁨Fₐₜₐₗᵢₛₘ ᴱᵍᵒ⁩', true],
+  ['14385539380', '‎⁨Fₐₜₐₗᵢₛₘ ᴱᵍᵒ⁩', true],
+  ['393515623563 ', '𝔇𝔞𝔯𝔨𝔫𝔦𝔤𝔥𝔱 ᴱᵍᵒ, true],	
   ['xxxxxxxxxx',],
   ['xxxxxxxxxx'],
   ['xxxxxxxxxx'],
